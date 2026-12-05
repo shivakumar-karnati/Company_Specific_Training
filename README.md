@@ -131,3 +131,92 @@ This repository contains the code, notebooks, and practice files developed durin
 ---
 
 **Training Progress:** Day 1 Completed
+
+
+
+# Day 2 – Data Preprocessing and Linear Regression
+
+## Overview
+
+Day 2 of my Company-Specific Training focused on learning data preprocessing techniques and understanding Linear Regression using Python.
+
+I also continued working with the C++ Q&A application.
+
+## Topics Covered
+
+### 1. Data Preprocessing
+
+Learned how to prepare datasets before applying machine learning algorithms.
+
+Topics include:
+
+- Loading datasets using Pandas.
+- Handling missing values using `SimpleImputer`.
+- Encoding categorical data using `OneHotEncoder`.
+- Using `ColumnTransformer`.
+- Preparing input features and output labels.
+
+### 2. Linear Regression
+
+Learned the fundamentals of Linear Regression, a supervised machine learning algorithm used to predict continuous numerical values.
+
+Topics include:
+
+- Introduction to Linear Regression.
+- Understanding independent and dependent variables.
+- Training a Linear Regression model.
+- Making predictions using the trained model.
+- Understanding the relationship between input and output variables.
+
+### 3. C++ Q&A Application
+
+Continued working on a C++ question-and-answer application using Python.
+
+## Technologies and Libraries Used
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Jupyter Notebook
+- Streamlit (for the application)
+
+## Project Structure
+
+```text
+day_2/
+│
+├── cppApp.py
+├── CppData.txt
+├── data_preprocessing2.ipynb
+└── linear_regression.ipynb
+```
+
+## Files Description
+
+| File Name | Description |
+|---|---|
+| `cppApp.py` | C++ Q&A application |
+| `CppData.txt` | C++ reference data |
+| `data_preprocessing2.ipynb` | Data preprocessing practice |
+| `linear_regression.ipynb` | Linear Regression implementation |
+
+## Learning Outcome
+
+By the end of Day 2, I gained practical experience with:
+
+- Preparing datasets for machine learning.
+- Handling missing values.
+- Encoding categorical variables.
+- Understanding the fundamentals of Linear Regression.
+- Working with Python machine learning libraries.
+
+## Conclusion
+
+Day 2 helped me strengthen my understanding of data preprocessing and machine learning fundamentals. I will continue building my practical knowledge through the upcoming training sessions.
+
+---
+
+**Company-Specific Training – Day 2**
+
+*Learning, Practicing, and Building Every Day!*

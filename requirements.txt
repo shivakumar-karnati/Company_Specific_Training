@@ -1,0 +1,12 @@
+streamlit
+ollama
+langchain
+langchain-community
+langchain-ollama
+pandas
+numpy
+matplotlib
+langchain_text_splitters
+faiss-cpu
+langchain_huggingface
+sentence_transformers
