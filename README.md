@@ -220,3 +220,192 @@ Day 2 helped me strengthen my understanding of data preprocessing and machine le
 **Company-Specific Training – Day 2**
 
 *Learning, Practicing, and Building Every Day!*
+
+
+# Day 3 – Polynomial Regression
+
+## Overview
+On Day 3 of my Company-Specific Training, I focused on understanding Polynomial Regression and practicing Machine Learning concepts using Python and Scikit-learn.
+
+I explored how regression models work, how polynomial features are created, and how models can be used to make predictions.
+
+## Topics Covered
+
+- Introduction to Polynomial Regression
+- Understanding Linear Regression
+- Polynomial Features
+- Polynomial Regression using Scikit-learn
+- Selecting Polynomial Degree
+- Model Training using `fit()`
+- Making Predictions using `predict()`
+- Data Visualization using Matplotlib
+- Model Evaluation:
+  - R² Score
+  - Mean Absolute Error (MAE)
+  - Mean Squared Error (MSE)
+  - Root Mean Squared Error (RMSE)
+
+## Files Included
+
+| File Name | Description |
+|---|---|
+| `polynomial_regression.ipynb` | Implementation and practice of Polynomial Regression. |
+| `project_1.ipynb` | Practical project work using concepts learned during training. |
+
+## Technologies Used
+
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- Jupyter Notebook
+
+## Learning Outcomes
+
+- Understood the working of Polynomial Regression.
+- Learned how to transform input features using `PolynomialFeatures`.
+- Trained regression models using Scikit-learn.
+- Learned how to make predictions using trained models.
+- Compared Linear and Polynomial Regression.
+- Understood different regression evaluation metrics.
+
+## Conclusion
+
+Day 3 helped me strengthen my understanding of regression algorithms and gain practical experience in implementing Machine Learning models using Python.
+
+# Day 4 – Clustering
+
+## Overview
+On Day 4 of my Company-Specific Training, I focused on understanding Clustering, an Unsupervised Machine Learning technique.
+
+I explored how clustering algorithms group similar data points and practiced customer segmentation using the K-Means Clustering algorithm.
+
+## Topics Covered
+
+- Introduction to Unsupervised Learning
+- Introduction to Clustering
+- K-Means Clustering
+- Understanding Centroids
+- Selecting the Number of Clusters
+- Elbow Method
+- Within-Cluster Sum of Squares (WCSS)
+- Customer Segmentation
+- Cluster Visualization
+- Silhouette Score for Cluster Evaluation
+
+## Dataset Used
+
+**Mall Customers Dataset**
+
+The dataset contains customer information, including:
+
+- Customer ID
+- Gender
+- Age
+- Annual Income
+- Spending Score
+
+The main objective was to group customers based on their Annual Income and Spending Score.
+
+## File Included
+
+| File Name | Description |
+|---|---|
+| `clustering.ipynb` | Implementation and practice of Clustering using K-Means. |
+
+## Technologies Used
+
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- Jupyter Notebook
+
+## Learning Outcomes
+
+- Understood the difference between Supervised and Unsupervised Learning.
+- Learned how K-Means Clustering works.
+- Understood how to select the number of clusters using the Elbow Method.
+- Learned how to train a K-Means model.
+- Practiced customer segmentation.
+- Visualized different customer groups.
+- Learned how to evaluate clustering using the Silhouette Score.
+
+## Conclusion
+
+Day 4 helped me understand Unsupervised Machine Learning and how clustering algorithms can be used to identify patterns and group similar customers.
+
+
+# Day 5 – Python Libraries Practice
+
+## Overview
+On Day 5 of my Company-Specific Training, I focused on practicing important Python libraries used in Data Science and Machine Learning.
+
+I worked with NumPy, Pandas, and Matplotlib to understand numerical operations, data manipulation, and data visualization.
+
+I also worked on a practical project using the concepts learned.
+
+## Topics Covered
+
+### 1. NumPy
+- Introduction to NumPy
+- Creating Arrays
+- Array Operations
+- Array Indexing and Slicing
+- Mathematical Operations
+- Array Manipulation
+
+### 2. Pandas
+- Introduction to Pandas
+- Series and DataFrames
+- Reading CSV Files
+- Exploring Datasets
+- Selecting Rows and Columns
+- Data Filtering
+- Handling Missing Values
+- Data Manipulation
+
+### 3. Matplotlib
+- Introduction to Data Visualization
+- Creating Line Plots
+- Scatter Plots
+- Bar Charts
+- Adding Titles and Labels
+- Customizing Graphs
+- Visualizing Data
+
+### 4. Practical Project
+Applied Python library concepts through practical project work.
+
+## Files Included
+
+| File Name | Description |
+|---|---|
+| `numpyPractice.ipynb` | Practice of NumPy operations and array manipulation. |
+| `pandasPractice.ipynb` | Practice of data handling and manipulation using Pandas. |
+| `matplotlib_practice.ipynb` | Practice of data visualization using Matplotlib. |
+| `project.ipynb` | Practical project work using Python libraries. |
+
+## Technologies Used
+
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Jupyter Notebook
+
+## Learning Outcomes
+
+- Learned how to work with NumPy arrays.
+- Practiced numerical and mathematical operations.
+- Learned how to load and manipulate datasets using Pandas.
+- Understood Series and DataFrames.
+- Practiced creating different types of visualizations using Matplotlib.
+- Improved practical Python programming skills.
+- Applied Python library concepts in project work.
+
+## Conclusion
+
+Day 5 helped me improve my Python programming skills and understand how NumPy, Pandas, and Matplotlib are used in Data Science and Machine Learning.
